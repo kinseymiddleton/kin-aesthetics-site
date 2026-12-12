@@ -1,0 +1,3 @@
+# Send the alternate spelling to the primary domain so search engines index one site
+https://kinaestheticmarketing.com/*      https://kinaestheticsmarketing.com/:splat  301!
+https://www.kinaestheticmarketing.com/*  https://kinaestheticsmarketing.com/:splat  301!
